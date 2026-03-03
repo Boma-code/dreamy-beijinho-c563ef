@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Author Dashboard - Boomi</title>
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script>const ChartJS = window.Chart;</script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #ffffff;
+            --accent-color: #dc2626;
+            --secondary-color: #c0c0c0;
+        }
+    }
+    @layer utilities {
+        .text-balance {
+            text-wrap: balance;
+        }
+        .gradient-hero {
+            background: radial-gradient(ellipse at center, #ffffff 0%, #e8e8e8 50%, #2c2c2c 100%);
+        }
+        .gradient-section {
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(192,192,192,0.1) 100%);
+        }
+        .literary-title {
+            position: relative;
+            font-style: italic;
+            letter-spacing: 0.05em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .image-depth {
+            position: relative;
+            box-shadow: 8px 8px 0px rgba(220, 38, 38, 0.15), 12px 12px 20px rgba(0, 0, 0, 0.2);
+            transform: perspective(1000px) rotateX(2deg) rotateY(-2deg);
+        }
+        .offset-card {
+            position: relative;
+            top: 0;
+            transition: all 0.3s ease;
+        }
+        .offset-card:hover {
+            top: -4px;
+            box-shadow: 12px 12px 0px rgba(220, 38, 38, 0.2);
+        }
+    }
+    </style>
+</head>
+<body class="bg-white text-gray-900 font-serif antialiased selection:bg-red-200 selection:text-red-900">
+    <div id="root"></div>
+
+    <script type="text/babel" src="utils/db.js"></script>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="dashboard-app.js"></script>
+</body>
+</html>
